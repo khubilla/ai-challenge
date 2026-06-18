@@ -28,9 +28,9 @@ docs/       Design docs and implementation plans
 Backend runs at `http://localhost:8080`. Frontend proxies `/api/*` to backend in development.
 
 ## Current State
-- [ ] Milestone 1: Project & User Foundation
-- [ ] Milestone 2: Kanban Board
-- [ ] Milestone 3: Issue Details & Assignment
+- [x] Milestone 1: Project & User Foundation
+- [x] Milestone 2: Kanban Board
+- [x] Milestone 3: Issue Details & Assignment
 
 ## Key Domain Rules
 - Issue keys are auto-generated: `{projectKey}-{sequentialNumber}` (e.g., NEX-1, NEX-2)

@@ -8,7 +8,7 @@ import java.time.LocalDateTime;
 public class Project {
 
     @Id
-    @Column(nullable = false, unique = true, length = 6)
+    @Column(name = "project_key", nullable = false, unique = true, length = 6)
     private String key;
 
     @Column(nullable = false)
